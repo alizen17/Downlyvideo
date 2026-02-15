@@ -1,0 +1,63 @@
+
+.platform-card {
+  background: radial-gradient(circle at top left, #1a2a2f, #0b1215);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 18px;
+  padding: 24px;
+  color: #eaffff;
+  transition: all 0.4s ease;
+}
+
+/* Glow effect */
+.platform-card::before {
+  content: "";
+  border-radius: 18px;
+  background: linear-gradient(
+    120deg,
+    rgba(0, 255, 200, 0.35),
+    transparent,
+    rgba(0, 255, 200, 0.35)
+  );
+  opacity: 0;
+  filter: blur(20px);
+  transition: opacity 0.4s ease;
+  z-index: -1;
+}
+
+.platform-card:hover::before {
+  opacity: 1;
+}
+
+.platform-card:hover {
+  box-shadow:
+    0 0 25px rgba(0, 255, 200, 0.35),
+    inset 0 0 10px rgba(0, 255, 200, 0.15);
+  transform: translateY(-6px);
+}
+
+/* Icon */
+.icon-box {
+  width: 48px;
+  height: 48px;
+  background: linear-gradient(135deg, #2fffd5, #18cfa3);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  margin-bottom: 16px;
+  color: #002b24;
+}
+
+/* Text */
+.title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.description {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #b7e5dc;
+}

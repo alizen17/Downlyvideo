@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="../styles/InteractiveBackground.css" />
+    <link rel="stylesheet" href="../styles/Navbar.css">
+    <title>Contact</title>
+  </head>
+  <body class="font-monospace ">
+    
+    
+    <nav
+      class="navbar direction-ltr navbar-expand-lg py-3 fixed-top"
+      style="background-color: #02090a"
+    >
+      <div class="container">
+        <a
+          href="../index.html"
+          class="navbar-brand d-flex text-decoration-none"
+        >
+          <img
+            src="../imgs/logo3.png"
+            alt="Logo"
+            class="img-fluid"
+            style="height: 30px"
+          />
+          <div>
+            <span style="color: #66ffd9">Downly</span>
+            <span style="color: #0d6efd">video</span>
+          </div>
+        </a>
+
+        <div
+          class="header-lang ms-auto d-flex align-items-center justify-content-center d-flex d-sm-none"
+        >
+          <span class="header-lang-select text-uppercase">
+            <span class="current-lang-label">EN</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-chevron-down"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+              />
+            </svg>
+          </span>
+          <ul
+            class="header-lang-submenu text-center list-unstyled lang-list"
+          ></ul>
+        </div>
+
+        <button
+          class="navbar-toggler ms-2"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          style="background-color: #02090a"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" style="color: #66ffd9">Downly</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="offcanvas"
+            ></button>
+          </div>
+
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+              <li class="nav-item me-4">
+                <a
+                  href="../index.html"
+                  class="nav-link"
+                  data-i18n="Home"
+                  ></a
+                >
+              </li>
+              <li class="nav-item me-4">
+                <a
+                  href="./Features.html"
+                  class="nav-link"
+                  data-i18n="Features"
+                  ></a
+                >
+              </li>
+              <li class="nav-item me-4">
+                <a href="./About.html" class="nav-link" data-i18n="About"></a>
+              </li>
+              <li class="nav-item me-4">
+                <a href="./Contact.html" class="nav-link" data-i18n="Contact"></a>
+              </li>
+            </ul>
+
+            <div
+              class="header-lang d-flex align-items-center justify-content-center d-none d-sm-flex"
+            >
+              <span class="header-lang-select text-uppercase">
+                <i class="bi bi-globe"></i>
+                <span class="current-lang-label">EN</span>
+                <svg
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+                  />
+                </svg>
+              </span>
+              <ul
+                class="header-lang-submenu text-center list-unstyled lang-list"
+              ></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="bg-container">
+      <div class="geometric-grid-base"></div>
+      <div class="geometric-grid-active"></div>
+      <div class="mouse-glow"></div>
+    </div>
+    <div
+      id="interactive-bg"
+      style="
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: -1;
+        
+      "
+    ></div>
+
+    <div class="container-fluid min-vh-100 py-5" style="margin-top: 3rem;"  >
+      <div class="container text-center mb-5">
+        <h1
+          class="display-4 fw-bold mb-3"
+          data-i18n="titlecontact"
+          style="
+            color: rgba(66, 253, 197, 0.7);
+            text-shadow: 0 0 20px rgba(0, 255, 191, 0.3);
+          "
+        ></h1>
+        <p
+          class="text-secondary mx-auto col-md-8 col-lg-6 lead fs-6"
+          data-i18n="desccontact"
+        ></p>
+      </div>
+
+      <div class="container-fluid">
+        <div class="row justify-content-center g-4">
+          <div class="col-md d-none d-sm-inline">
+            <div
+              style="
+                background-color: white;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 200px;
+                border-radius: 8px;
+              "
+            >
+              <h1 class="text-dark">اعلان</h1>
+            </div>
+          </div>
+
+          <div
+            class="col-md-7"
+            style="box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5)"
+          >
+            <div
+              class="card border-secondary p-4 rounded-4"
+              style="background-color: #1a1a1a !important"
+            >
+              <div class="mb-4">
+                <label
+                  class="form-label text-secondary small mb-2"
+                  data-i18n="labelname"
+                ></label>
+                <div class="input-group">
+                  <span
+                    class="input-group-text bg-dark border-secondary text-secondary"
+                    ><i class="fa-regular fa-user"></i
+                  ></span>
+                  <input
+                    type="text"
+                    class="form-control bg-dark border-secondary text-white shadow-none"
+                  />
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label
+                  class="form-label text-secondary small mb-2"
+                  data-i18n="labelemail"
+                ></label>
+                <div class="input-group">
+                  <span
+                    class="input-group-text bg-dark border-secondary text-secondary"
+                    ><i class="fa-regular fa-envelope"></i
+                  ></span>
+                  <input
+                    type="email"
+                    class="form-control bg-dark border-secondary text-white shadow-none"
+                  />
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label
+                  class="form-label text-secondary small mb-2"
+                  data-i18n="labeltype"
+                ></label>
+                <div class="row g-2">
+                  <div class="col">
+                    <button
+                      type="button"
+                      id="btn-Inquiry"
+                      class="btn w-100 py-3 rounded-3"
+                      data-type="Inquiry"
+                      onclick="switchType('Inquiry')"
+                      style="
+                        background-color: #1a2e42;
+                        border: 1px solid #3b82f6;
+                        color: #3b82f6;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                      "
+                    >
+                      <i class="fa-regular fa-circle-question fs-4 mb-2"></i>
+                      <span
+                        class="small fw-bold"
+                        data-i18n="typeinquiry"
+                      ></span>
+                    </button>
+                  </div>
+                  <div class="col">
+                    <button
+                      type="button"
+                      id="btn-Complaint"
+                      class="btn w-100 py-3 rounded-3"
+                      data-type="Complaint"
+                      onclick="switchType('Complaint')"
+                      style="
+                        background-color: #1b2a32;
+                        border: 1px solid #136a5c;
+                        color: #66ffd9;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                      "
+                    >
+                      <i class="fa-solid fa-circle-exclamation fs-4 mb-2"></i>
+                      <span
+                        class="small fw-bold"
+                        data-i18n="typecomplaint"
+                      ></span>
+                    </button>
+                  </div>
+                  <div class="col">
+                    <button
+                      type="button"
+                      id="btn-Suggestion"
+                      class="btn w-100 py-3 rounded-3"
+                      data-type="Suggestion"
+                      onclick="switchType('Suggestion')"
+                      style="
+                        background-color: #1b2a32;
+                        border: 1px solid #136a5c;
+                        color: #66ffd9;
+                        display: flex;
+                        flex-direction: column;
+                        align-items: center;
+                      "
+                    >
+                      <i class="fa-regular fa-lightbulb fs-4 mb-2"></i>
+                      <span
+                        class="small fw-bold"
+                        data-i18n="typesuggestion"
+                      ></span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mb-4">
+                <label
+                  class="form-label text-secondary small mb-2"
+                  data-i18n="labelmessage"
+                ></label>
+                <div
+                  id="msg-container"
+                  class="input-group rounded-3"
+                  style="border: 1.7px solid #3b82f6; transition: all 0.3s ease"
+                >
+                  <span
+                    class="input-group-text bg-dark border-0 text-secondary align-items-start pt-3"
+                  >
+                    <i
+                      id="msg-icon"
+                      class="fa-regular fa-comment-dots"
+                      style="color: #3b82f6"
+                    ></i>
+                  </span>
+                  <textarea
+                    id="msg-text"
+                    class="form-control bg-dark border-0 shadow-none"
+                    rows="5"
+                    style="resize: none; color: #3b82f6"
+                  ></textarea>
+                </div>
+              </div>
+
+              <button
+                class="btn w-100 py-3 rounded-3 fw-bold border-0"
+                style="
+                  background: linear-gradient(90deg, #10b981, #34d399);
+                  color: white;
+                "
+              >
+                <i class="fa-solid fa-paper-plane me-2"></i
+                ><span data-i18n="btnsend"></span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-md d-none d-sm-inline">
+            <div
+              style="
+                background-color: white;
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                min-height: 200px;
+                border-radius: 8px;
+              "
+            >
+              <h1 class="text-dark">اعلان</h1>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-12 mt-3">
+          <div
+            style="
+              background-color: white;
+              height: 100px;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              border-radius: 8px;
+            "
+          >
+            <h1 class="text-dark">اعلان</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="Footer-placeholder"></div>
+
+    <script src="../js/lang.js"></script>
+    <script src="../js/InteractiveBackground.js"></script>
+    <script src="/js/Nav.js"></script>
+  </body>
+</html>
+

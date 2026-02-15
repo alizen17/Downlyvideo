@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+    />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/imgs/logo3.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="../styles/Feature.css" />
+    <link rel="stylesheet" href="../styles/InteractiveBackground.css">
+    <link rel="stylesheet" href="../styles/Navbar.css">
+    <title>Features</title>
+  </head>
+  <body>
+    
+    
+    <nav
+      class="navbar direction-ltr navbar-expand-lg py-3 fixed-top"
+      style="background-color: #02090a"
+    >
+      <div class="container">
+        <a
+          href="../index.html"
+          class="navbar-brand d-flex text-decoration-none"
+        >
+          <img
+            src="../imgs/logo3.png"
+            alt="Logo"
+            class="img-fluid"
+            style="height: 30px"
+          />
+          <div>
+            <span style="color: #66ffd9">Downly</span>
+            <span style="color: #0d6efd">video</span>
+          </div>
+        </a>
+
+        <div
+          class="header-lang ms-auto d-flex align-items-center justify-content-center d-flex d-sm-none"
+        >
+          <span class="header-lang-select text-uppercase">
+            <span class="current-lang-label">EN</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-chevron-down"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+              />
+            </svg>
+          </span>
+          <ul
+            class="header-lang-submenu text-center list-unstyled lang-list"
+          ></ul>
+        </div>
+
+        <button
+          class="navbar-toggler ms-2"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          style="background-color: #02090a"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" style="color: #66ffd9">Downly</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="offcanvas"
+            ></button>
+          </div>
+
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+              <li class="nav-item me-4">
+                <a
+                  href="../index.html"
+                  class="nav-link"
+                  data-i18n="Home"
+                  ></a
+                >
+              </li>
+              <li class="nav-item me-4">
+                <a
+                  href="./Features.html"
+                  class="nav-link"
+                  data-i18n="Features"
+                  ></a
+                >
+              </li>
+              <li class="nav-item me-4">
+                <a href="./About.html" class="nav-link" data-i18n="About"></a>
+              </li>
+              <li class="nav-item me-4">
+                <a href="./Contact.html" class="nav-link" data-i18n="Contact"></a>
+              </li>
+            </ul>
+
+            <div
+              class="header-lang d-flex align-items-center justify-content-center d-none d-sm-flex"
+            >
+              <span class="header-lang-select text-uppercase">
+                <i class="bi bi-globe"></i>
+                <span class="current-lang-label">EN</span>
+                <svg
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+                  />
+                </svg>
+              </span>
+              <ul
+                class="header-lang-submenu text-center list-unstyled lang-list"
+              ></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="bg-container">
+      <div class="geometric-grid-base"></div>
+      <div class="geometric-grid-active"></div>
+      <div class="mouse-glow"></div>
+    </div>
+    <!-- InteractiveBackground burada JS ile geliyordu, HTML'de yok -->
+
+    <div class="container-fluid" style="margin-top: 5.3rem">
+      <div class="row">
+        <!-- Sol Reklam -->
+        <div
+          class="col-md d-none d-sm-inline"
+          style="width: 300px; height: 600px"
+        >
+          <div
+            class="w-100"
+            style="
+              background-color: white;
+              height: 100%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+            "
+          >
+            <h1>اعلان</h1>
+          </div>
+        </div>
+
+        <!-- Orta Alan -->
+        <div class="col-md-8">
+          <div class="text-center">
+            <h2
+              style="
+                color: #1cd8a2;
+                text-shadow: 2px 2px 25px #1cd8a2;
+                font-size: 2.25rem;
+                line-height: 2.5rem;
+              "
+              data-i18n="Features"
+            ></h2>
+
+            <p class="mt-4" style="color: #7ab8a8" data-i18n="FeaturesDesc"></p>
+          </div>
+
+          <div class="row justify-content-center">
+            <!-- Card 1 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-earth-africa"></i>
+                </div>
+                <h3 class="title" data-i18n="card1title"></h3>
+                <p class="description" data-i18n="card11desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3 class="title" data-i18n="card2title"></h3>
+                <p class="description" data-i18n="card2desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-sliders"></i>
+                </div>
+                <h3 class="title" data-i18n="card3title"></h3>
+                <p class="description" data-i18n="card3desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-list"></i>
+                </div>
+                <h3 class="title" data-i18n="card4title"></h3>
+                <p class="description" data-i18n="card4desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-bolt"></i>
+                </div>
+                <h3 class="title" data-i18n="card5title"></h3>
+                <p class="description" data-i18n="card5desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-shield-halved"></i>
+                </div>
+                <h3 class="title" data-i18n="card6title"></h3>
+                <p class="description" data-i18n="card6desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-mobile-screen"></i>
+                </div>
+                <h3 class="title" data-i18n="card7title"></h3>
+                <p class="description" data-i18n="card7desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 9 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-layer-group"></i>
+                </div>
+                <h3 class="title" data-i18n="card9title"></h3>
+                <p class="description" data-i18n="card9desc"></p>
+              </div>
+            </div>
+
+            <!-- Card 10 -->
+            <div class="col-lg-4 col-12 my-3">
+              <div class="platform-card h-100">
+                <div class="icon-box">
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <h3 class="title" data-i18n="card10title"></h3>
+                <p class="description" data-i18n="card10desc"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sağ Reklam -->
+        <div
+          class="col-md d-none d-sm-inline"
+          style="width: 300px; height: 600px"
+        >
+          <div
+            class="w-100"
+            style="
+              background-color: white;
+              height: 100%;
+              display: flex;
+              justify-content: center;
+              align-items: center;
+            "
+          >
+            <h1>اعلان</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Alt Reklam -->
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-md-12">
+          <div
+            class="bg-white text-dark"
+            style="
+              display: flex;
+              justify-content: center;
+              align-items: center;
+              height: 200px;
+            "
+          >
+            <div class="h1">Ad</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div id="Footer-placeholder"></div>
+
+    <script src="../js/lang.js"></script>
+    <script src="js/Nav.js"></script>
+
+    <script src="../js/InteractiveBackground.js"></script>
+  </body>
+</html>

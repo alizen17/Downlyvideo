@@ -1,0 +1,585 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+    />
+    <link rel="icon" type="image/svg+xml" href="./src/assets/imgs/logo3.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="styles/Home.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles/InteractiveBackground.css" />
+    <link rel="stylesheet" href="styles/Navbar.css" />
+    <title>Home</title>
+  </head>
+  <body>
+    <div class="fixed-top" id="Navbar-placeholder"></div>    
+    <div class="bg-container">
+      <div class="geometric-grid-base"></div>
+      <div class="geometric-grid-active"></div>
+      <div class="mouse-glow"></div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/lang.js"></script>
+    <script src="js/InteractiveBackground.js"></script>
+    <script src="js/Nav.js"></script>
+    
+    <nav
+      class="navbar direction-ltr navbar-expand-lg py-3 fixed-top"
+      style="background-color: #02090a"
+    >
+      <div class="container">
+        <a
+          href="./components/index.html"
+          class="navbar-brand d-flex text-decoration-none"
+        >
+          <img
+            src="./imgs/logo3.png"
+            alt="Logo"
+            class="img-fluid"
+            style="height: 30px"
+          />
+          <div>
+            <span style="color: #66ffd9">Downly</span>
+            <span style="color: #0d6efd">video</span>
+          </div>
+        </a>
+
+        <div
+          class="header-lang ms-auto d-flex align-items-center justify-content-center d-flex d-sm-none"
+        >
+          <span class="header-lang-select text-uppercase">
+            <span class="current-lang-label">EN</span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-chevron-down"
+              viewBox="0 0 16 16"
+            >
+              <path
+                fill-rule="evenodd"
+                d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+              />
+            </svg>
+          </span>
+          <ul
+            class="header-lang-submenu text-center list-unstyled lang-list"
+          ></ul>
+        </div>
+
+        <button
+          class="navbar-toggler ms-2"
+          type="button"
+          data-bs-toggle="offcanvas"
+          data-bs-target="#offcanvasNavbar"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div
+          class="offcanvas offcanvas-end"
+          tabindex="-1"
+          id="offcanvasNavbar"
+          style="background-color: #02090a"
+        >
+          <div class="offcanvas-header">
+            <h5 class="offcanvas-title" style="color: #66ffd9">Downly</h5>
+            <button
+              type="button"
+              class="btn-close btn-close-white"
+              data-bs-dismiss="offcanvas"
+            ></button>
+          </div>
+
+          <div class="offcanvas-body">
+            <ul class="navbar-nav justify-content-center flex-grow-1 pe-3">
+              <li class="nav-item me-4">
+                <a
+                  href="./index.html"
+                  class="nav-link"
+                  data-i18n="Home"
+                  ></a
+                >
+              </li>
+              <li class="nav-item me-4">
+                <a
+                  href="./components/Features.html"
+                  class="nav-link"
+                  data-i18n="Features"
+                  ></a
+                >
+              </li>
+              <li class="nav-item me-4">
+                <a href="./components/About.html" class="nav-link" data-i18n="About"></a>
+              </li>
+              <li class="nav-item me-4">
+                <a href="./components/Contact.html" class="nav-link" data-i18n="Contact"></a>
+              </li>
+            </ul>
+
+            <div
+              class="header-lang d-flex align-items-center justify-content-center d-none d-sm-flex"
+            >
+              <span class="header-lang-select text-uppercase">
+                <i class="bi bi-globe"></i>
+                <span class="current-lang-label">EN</span>
+                <svg
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  viewBox="0 0 16 16"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M1.646 4.646a.5.5 0 0 1 .708 0L8 10.293l5.646-5.647a.5.5 0 0 1 .708.708l-6 6a.5.5 0 0 1-.708 0l-6-6a.5.5 0 0 1 0-.708"
+                  />
+                </svg>
+              </span>
+              <ul
+                class="header-lang-submenu text-center list-unstyled lang-list"
+              ></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <div class="container-fluid" style="margin-top: 4.8rem;">
+      <div class="col-md-12 mt-4"></div>
+      <div class="row justify-content-center mt-3">
+        <div class="col-md-5">
+          <div class="text-center">
+            <h1 class="fw-bold" style="color: #66FFD9;" data-i18n="EffortlessDownloads"></h1>
+          </div>
+          <p class="mt-3 fw-bold text-import" style="font-size: 0.8rem; color: #7AB8A8;" data-i18n="FastSecure"></p>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div style="width:300px;height:600px;" class="col-md d-none d-sm-inline">
+          <div class="w-100" style="background-color: white; height: 100%; display: flex; justify-content: center; align-items: center;">
+            <h1>اعلان</h1>
+          </div>
+        </div>
+        <div class="col-md-7">
+          <div class="d-inline d-sm-none text-white"></div>
+          <div class="p-4 rounded-4" style="border: #DEE2E6 solid 1px; background-color: #121B20;">
+            <div class="row">
+              <div class="col-md-6 col-6">
+                <div class="">
+                  <button id="videoBtn" style="border: none; background: linear-gradient(90deg, #27b9b5 0%, #35d779 100%); background-color: #1B2A32; color: #66FFD9;" class="w-100 rounded-3 p-3">
+                    <i class="fa-solid fa-video"></i> <span data-i18n="Video"></span>
+                  </button>
+                </div>
+              </div>
+              <div class="col-md-6 col-6">
+                <div class="">
+                  <button id="audioBtn" style="border: none; background-color: #1B2A32; color: #66FFD9;" class="w-100 rounded-3 p-3">
+                    <i class="fa-solid fa-music"></i> <span data-i18n="Audio"></span>
+                  </button>
+                </div>
+              </div>
+              <div class="d-flex mt-4 gap-1">
+                <button id="singleBtn" style="background-color: #131E24; border: #0E6252 solid 1px; color: #4BC8AB;" class="w-100 py-1 rounded-3">
+                  <i class="fa-solid fa-download"></i> <span data-i18n="Single"></span>
+                </button>
+                <button id="playlistBtn" style="background-color: #131E24; border: #0E6252 solid 1px; color: #4BC8AB;" class="w-100 py-1 rounded-3">
+                  <i class="fa-solid fa-indent"></i> <span data-i18n="Playlist"></span>
+                </button>
+                <button id="batchBtn" style="background-color: #131E24; border: #0E6252 solid 1px; color: #4BC8AB;" class="w-100 py-1 rounded-3">
+                  <i class="fa-solid fa-layer-group"></i> <span data-i18n="Batch"></span>
+                </button>
+              </div>
+              <div class="col-md-12">
+                <div class="mt-4">
+                  <div id="singleInput" style="display: none;">
+                    <input style="background-color: #152228; color: #64F9D4; border: #0F6555 solid 1px;" class="w-100 py-2 px-2 rounded-3 urlinp" type="url" />
+                  </div>
+                  <div id="playlistInput" style="display: none;">
+                    <input style="background-color: #152228; color: #64F9D4; border: #0F6555 solid 1px;" class="w-100 py-2 px-2 rounded-3 urlinp" type="url" />
+                  </div>
+                  <div id="batchInput" style="display: none;">
+                    <label id="batchLabel" style="color: #76B1A3;"></label>
+                    <div id="batchScroll" style="transition: all 4s ease;">
+                      <div id="batchContainer"></div>
+                    </div>
+                    <div class="row">
+                      <div class="col-md-9 col-7">
+                        
+                        <button id="addUrlBtn" style="background-color: #131D24; border: #098F71 dashed 1px; color: #66FFD9;" class="mt-2 py-2 px-3 rounded-3">
+                          <span>+</span> <span data-i18n="AddAnotherURL"></span>
+                        </button>
+                      </div>
+                      <div class="col-md-3 col-5 text-end">
+                        <button type="button" id="clearAllBtn" data-bs-toggle="modal" data-bs-target="#example-modal" style="background-color: #131D24; border: #098F71 dashed 1px; color: #66FFD9;" class="mt-2 py-2 px-3 rounded-3 Clearall" data-i18n="Clearall"></button>
+                        <div class="modal fade" id="example-modal" tabindex="-1" aria-hidden="true">
+                          <div class="modal-dialog">
+                            <div class="modal-content">
+                              <div class="modal-header">
+                                <h5 class="modal-title" data-i18n="ConfirmClearAll"></h5>
+                              </div>
+                              <div class="modal-body text-start">
+                                <p style="font-size: 1.33rem;" data-i18n="Areyousure"></p>
+                              </div>
+                              <div class="modal-footer">
+                                <button class="btn btn-success" data-bs-dismiss="modal" data-i18n="Cancel"></button>
+                                <button class="btn btn-danger" id="confirmClearBtn"><span data-i18n="Confirm"></span> <span id="clearCount">0</span> Links</button>
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div id="qualitySection" class="col-md-6 mt-3" style="display: none;">
+                <div class="">
+                  <label style="color: #76B1A3;" data-i18n="Quality"></label>
+                  <select class="form-select rounded-3 mt-2" id="qualitySelect" style="background-color: #1B2A32; color: #64FCD7;">
+                    <option value="1080p">1080p (Full HD) - 1920×1080</option>
+                    <option value="900p">900p - 1600×900</option>
+                    <option value="720p">720p (HD) - 1280×720</option>
+                    <option value="480p">480p (SD) - 854×480</option>
+                    <option value="360p">360p - 640×360</option>
+                    <option value="240p">240p - 426×240</option>
+                  </select>
+                </div>
+              </div>
+              <div id="videoFormatSection" class="col-md-6 mt-3" style="display: none;">
+                <div class="">
+                  <label style="color: #76B1A3;" data-i18n="Format"></label>
+                  <select class="form-select rounded-3 mt-2" id="videoFormatSelect" style="background-color: #1B2A32; color: #64FCD7;">
+                    <option value="MP4">MP4</option>
+                    <option value="WEBM">WEBM</option>
+                    <option value="MKV">MKV</option>
+                  </select>
+                </div>
+              </div>
+              <div id="audioFormatSection" class="col-md-12 mt-3" style="display: none;">
+                <div class="">
+                  <label style="color: #76B1A3;" data-i18n="Format"></label>
+                  <select class="form-select rounded-3 mt-2" id="audioFormatSelect" style="background-color: #1B2A32; color: #64FCD7;">
+                    <option value="MP3">MP3</option>
+                    <option value="WEBM">WEBM</option>
+                    <option value="MKV">MKV</option>
+                  </select>
+                </div>
+              </div>
+              <div class="col-md-12 mt-4">
+                <button style="border: none; background: linear-gradient(90deg, #27b9b5, #35d779);" class="w-100 rounded-3 fw-bold p-3 QuantumFetch">
+                  <i class="fa-solid fa-download"></i> <span data-i18n="QuantumFetch"></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-12 d-none d-sm-inline mt-4">
+            <div class="bg-white" style="display: flex; justify-content: center; align-items: center; height: 183.5px;">اعلان</div>
+          </div>
+          <div class="col-md-12 mt-4 d-inline d-sm-none d-flex justify-content-center">
+            <div class="bg-white" style="display: flex; justify-content: center; align-items: center; height: 250px; width: 300px;">اعلان</div>
+          </div>
+          <div class="col-md-12 mt-4 text-center align-items-stretch">
+            <div class="myicons">
+              <span class="icons rounded-5" style="cursor: pointer; background-color: #FF0000; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-youtube"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #E4405F; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-instagram"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #00F2EA; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-tiktok"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #000000; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem; color: white;">
+                <i class="fa-brands fa-x-twitter"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #1877F2; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-facebook-f"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #0088CC; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-telegram"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #9146FF; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-twitch"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #FFFC00; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-snapchat"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #E60023; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-pinterest-p"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #000000; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem; color: white;">
+                <i class="fa-brands fa-threads"></i>
+              </span>
+              <span class="icons" style="cursor: pointer; background-color: #FF4500; border-radius: 50%; width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.2rem;">
+                <i class="fa-brands fa-reddit-alien"></i>
+              </span>
+            </div>
+          </div>
+          <div class="row mt-5">
+            <div class="col-md-4 card-1 mt-3">
+              <div class="rounded-3 h-100 text-center p-5 platform-card" style="display: flex; justify-content: center; align-items: center;">
+                <div class="">
+                  <div style="display: inline-flex; justify-content: center; align-items: center; padding: 12px;" class="rounded-3 platform-card">
+                    <i class="fa-regular fa-clock" style="color: #0D6EFD; font-size: 1.5rem;"></i>
+                  </div>
+                  <h1 class="fs-6 mt-3" style="color: #66FFD9;" data-i18n="Instantaneous"></h1>
+                  <p style="color: #78B5A5;"><span data-i18n="Lightningfast"></span> <br> <span data-i18n="downloads"></span></p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 card-1 mt-3">
+              <div class="rounded-3 h-100 text-center p-5 platform-card" style="display: flex; justify-content: center; align-items: center;">
+                <div class="">
+                  <div style="display: inline-flex; justify-content: center; align-items: center; padding: 12px;" class="rounded-3 platform-card">
+                    <i class="fa-solid fa-layer-group" style="color: #0D6EFD; font-size: 1.5rem;"></i>
+                  </div>
+                  <h1 class="fs-6 mt-3" style="color: #66FFD9;" data-i18n="MultipleFormats"></h1>
+                  <p style="color: #78B5A5;"><span data-i18n="MP4MP3WEBM"></span> <span data-i18n="more"></span></p>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4 card-1 mt-3">
+              <div class="rounded-3 h-100 text-center p-5 platform-card" style="display: flex; justify-content: center; align-items: center;">
+                <div class="">
+                  <div style="display: inline-flex; justify-content: center; align-items: center; padding: 12px;" class="rounded-3 platform-card">
+                    <i class="fa-solid fa-shield-halved" style="color: #0D6EFD; font-size: 1.5rem;"></i>
+                  </div>
+                  <h1 class="fs-6 mt-3" style="color: #66FFD9;" data-i18n="SafeSecure"></h1>
+                  <p style="color: #78B5A5;"><span data-i18n="Nomalware"></span> <br> <span data-i18n="guaranteed"></span></p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div style="width:300px;height:600px;" class="col-md d-none d-sm-inline">
+          <div class="w-100" style="background-color: white; height: 100%; display: flex; justify-content: center; align-items: center;">
+            <h1>اعلان</h1>
+          </div>          
+        </div>
+      </div>
+    </div>
+
+
+
+     <script>
+      // State management for vanilla JS
+      let state = {
+        videoAudio: "Video",
+        single: "Single",
+        batchUrls: [""],
+        shake: false,
+        lang: localStorage.getItem("lang") || "en"
+      };
+
+      // Initialize translations for dynamic content
+      function initTranslations() {
+        document.querySelectorAll("[data-i18n]").forEach(el => {
+          const key = el.getAttribute("data-i18n");
+          if (translations[state.lang] && translations[state.lang][key]) {
+            el.textContent = translations[state.lang][key];
+          }
+        });
+      }
+
+      // Listen for language changes from Nav.js
+      let lastLang = state.lang;
+      setInterval(function() {
+        const currentLang = localStorage.getItem("lang") || "en";
+        if (currentLang !== lastLang) {
+          state.lang = currentLang;
+          lastLang = currentLang;
+          initTranslations();
+        }
+      }, 100);
+
+      // Update state and render
+      function setState(newState) {
+        state = { ...state, ...newState };
+        render();
+      }
+
+      // Render function
+      function render() {
+        updateVideoAudioDisplay();
+        updateSingleDisplay();
+        updateBatchDisplay();
+        updateFormDisplay();
+      }
+
+      function updateVideoAudioDisplay() {
+        const videoBtn = document.getElementById("videoBtn");
+        const audioBtn = document.getElementById("audioBtn");
+
+        videoBtn.style.background = state.videoAudio === "Video" 
+          ? "linear-gradient(90deg, #27b9b5 0%, #35d779 100%)" 
+          : "";
+        videoBtn.style.backgroundColor = state.videoAudio === "Video" ? "" : "#1B2A32";
+        videoBtn.style.color = state.videoAudio === "Video" ? "#1B2A32" : "#66FFD9";
+
+        audioBtn.style.background = state.videoAudio === "Audio Only" 
+          ? "linear-gradient(90deg, #27b9b5 0%, #35d779 100%)" 
+          : "";
+        audioBtn.style.backgroundColor = state.videoAudio === "Audio Only" ? "" : "#1B2A32";
+        audioBtn.style.color = state.videoAudio === "Audio Only" ? "#1B2A32" : "#66FFD9";
+
+        document.getElementById("qualitySection").style.display = state.videoAudio === "Video" ? "" : "none";
+        document.getElementById("videoFormatSection").style.display = state.videoAudio === "Video" ? "" : "none";
+        document.getElementById("audioFormatSection").style.display = state.videoAudio === "Audio Only" ? "" : "none";
+      }
+
+      function updateSingleDisplay() {
+        const singleBtn = document.getElementById("singleBtn");
+        const playlistBtn = document.getElementById("playlistBtn");
+        const batchBtn = document.getElementById("batchBtn");
+
+        [singleBtn, playlistBtn, batchBtn].forEach(btn => {
+          btn.style.backgroundColor = "#131E24";
+          btn.style.border = "#0E6252 solid 1px";
+          btn.style.color = "#4BC8AB";
+        });
+
+        if (state.single === "Single") {
+          singleBtn.style.backgroundColor = "#0F4A41";
+          singleBtn.style.border = "#00FFBF solid 1px";
+        } else if (state.single === "Playlist") {
+          playlistBtn.style.backgroundColor = "#0F4A41";
+          playlistBtn.style.border = "#00FFBF solid 1px";
+        } else if (state.single === "Batch") {
+          batchBtn.style.backgroundColor = "#0F4A41";
+          batchBtn.style.border = "#00FFBF solid 1px";
+        }
+
+        document.getElementById("singleInput").style.display = state.single === "Single" ? "inline" : "none";
+        document.getElementById("playlistInput").style.display = state.single === "Playlist" ? "inline" : "none";
+        document.getElementById("batchInput").style.display = state.single === "Batch" ? "inline" : "none";
+      }
+
+      function updateBatchDisplay() {
+        const batchContainer = document.getElementById("batchContainer");
+        batchContainer.innerHTML = "";
+
+        state.batchUrls.forEach((url, index) => {
+          const div = document.createElement("div");
+          div.className = "d-flex align-items-center gap-2 mt-2";
+
+          const input = document.createElement("input");
+          input.type = "url";
+          input.value = url;
+          input.style.cssText = "background-color: #152228; color: #64F9D4; border: #0F6555 solid 1px;";
+          input.className = "w-100 py-2 px-2 rounded-3 urlinp";
+          input.addEventListener("change", (e) => {
+            state.batchUrls[index] = e.target.value;
+            render();
+          });
+
+          div.appendChild(input);
+
+          if (index > 0) {
+            const removeBtn = document.createElement("button");
+            removeBtn.innerHTML = '<i class="fa-solid fa-trash"></i>';
+            removeBtn.style.cssText = "background-color: #E02424; border: none; color: #fff; width: 48px; height: 48px;";
+            removeBtn.className = "rounded-3 d-flex align-items-center justify-content-center";
+            removeBtn.addEventListener("click", () => {
+              state.batchUrls.splice(index, 1);
+              setState({});
+            });
+            div.appendChild(removeBtn);
+          }
+
+          batchContainer.appendChild(div);
+        });
+
+        const batchScroll = document.getElementById("batchScroll");
+        batchScroll.style.height = state.batchUrls.length >= 2 ? "100px" : "";
+        batchScroll.style.overflowY = state.batchUrls.length >= 2 ? "scroll" : "";
+        batchScroll.className = state.batchUrls.length > 1 ? "scrol" : "noscrol";
+      }
+
+      function updateFormDisplay() {
+        const batchLabel = document.getElementById("batchLabel");
+        batchLabel.textContent = (translations[state.lang]?.VideoURLs || "Video URLs") + 
+          " " + (state.batchUrls.length === 1 ? "" : state.batchUrls.length);
+      }
+
+      function addAnotherUrl() {
+        state.batchUrls.push("");
+        setState({});
+      }
+
+      function clearall() {
+        if (state.batchUrls.length === 1) {
+          state.shake = false;
+          setTimeout(() => {
+            state.shake = true;
+            render();
+          }, 10);
+          return;
+        }
+        state.batchUrls = [""];
+        setState({});
+        const modalElement = document.getElementById("example-modal");
+        const modal = bootstrap.Modal.getInstance(modalElement);
+        if (modal) {
+          modal.hide();
+        }
+      }
+
+      // Initialize on page load
+      document.addEventListener("DOMContentLoaded", () => {
+        // Wait a bit for translations to load from lang.js
+        setTimeout(() => {
+          initTranslations();
+          render();
+
+          // Event listeners
+          const videoBtn = document.getElementById("videoBtn");
+          const audioBtn = document.getElementById("audioBtn");
+          const singleBtn = document.getElementById("singleBtn");
+          const playlistBtn = document.getElementById("playlistBtn");
+          const batchBtn = document.getElementById("batchBtn");
+          const addUrlBtn = document.getElementById("addUrlBtn");
+          const confirmClearBtn = document.getElementById("confirmClearBtn");
+          const exampleModal = document.getElementById("example-modal");
+
+          if (videoBtn) videoBtn.addEventListener("click", () => setState({ videoAudio: "Video" }));
+          if (audioBtn) audioBtn.addEventListener("click", () => setState({ videoAudio: "Audio Only" }));
+          if (singleBtn) singleBtn.addEventListener("click", () => setState({ single: "Single" }));
+          if (playlistBtn) playlistBtn.addEventListener("click", () => setState({ single: "Playlist" }));
+          if (batchBtn) batchBtn.addEventListener("click", () => setState({ single: "Batch" }));
+          if (addUrlBtn) addUrlBtn.addEventListener("click", addAnotherUrl);
+          
+          // Modal confirm button
+          if (confirmClearBtn) {
+            confirmClearBtn.addEventListener("click", (e) => {
+              e.preventDefault();
+              clearall();
+            });
+          }
+
+          // Update translations when modal opens
+          if (exampleModal) {
+            exampleModal.addEventListener("show.bs.modal", () => {
+              initTranslations();
+              document.getElementById("clearCount").textContent = state.batchUrls.length === 1 ? "0" : state.batchUrls.length;
+            });
+          }
+        }, 100);
+      });
+    </script>
+
+  </body>
+</html>
